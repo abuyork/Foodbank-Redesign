@@ -1,0 +1,65 @@
+.section {
+  padding: var(--section-gap) 24px calc(var(--section-gap) * 2);
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  scroll-margin-top: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: var(--color-pure-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--size-heading-sm);
+  color: var(--color-charcoal-ink);
+  margin: 0 0 12px;
+}
+
+.body {
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-slate);
+  margin: 0 0 24px;
+}
+
+.paypalLogo {
+  height: 40px;
+  margin: 0 auto 16px;
+  filter: invert(1);
+}
+
+.button {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--size-body);
+  color: var(--color-pure-white);
+  background: var(--color-pressed-graphite);
+  border-radius: var(--radius-button);
+  padding: 12px 24px;
+  text-decoration: none;
+}
+
+.note {
+  font-size: var(--size-caption);
+  color: var(--color-stone);
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

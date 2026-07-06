@@ -1,0 +1,19 @@
+import type { ComponentType } from 'react';
+import HomeDesignPage from '../designs/home';
+
+// Each design folder under src/designs/<slug>/ implements the same 11 shared
+// sections (Nav, Hero, Mission, AwardsBanner, ImpactStats, PhotoShowcase,
+// HowItWorks, Supporters, RepeatCta, PaymentMethods, Footer) against the same
+// shared content (src/content/content.ts) — only layout/CSS/markup differ per
+// that design's spec in /Designs/*.md. Add one entry here per new design.
+export interface DesignEntry {
+  key: string;
+  label: string;
+  Component: ComponentType;
+}
+
+export const designRegistry: DesignEntry[] = [
+  { key: 'home', label: 'Home — Editorial Atelier', Component: HomeDesignPage },
+];
+
+export const defaultDesignKey = designRegistry[0].key;

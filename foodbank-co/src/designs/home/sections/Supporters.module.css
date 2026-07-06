@@ -1,0 +1,93 @@
+.section {
+  padding: var(--section-gap) 24px;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--size-heading);
+  letter-spacing: -0.56px;
+  color: var(--color-charcoal-ink);
+  margin: 0 0 8px;
+}
+
+.subheading {
+  font-size: var(--size-body);
+  color: var(--color-slate);
+  margin: 0 0 40px;
+  max-width: 500px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: var(--color-pure-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.photo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--size-subheading);
+  color: var(--color-charcoal-ink);
+  margin: 0;
+}
+
+.role {
+  font-size: var(--size-caption);
+  color: var(--color-stone);
+  margin: 4px 0 16px;
+}
+
+.quote {
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-slate);
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.footerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-fog);
+  padding-top: 16px;
+}
+
+.website {
+  font-size: var(--size-caption);
+  color: var(--color-pewter);
+  text-decoration: none;
+}
+
+.donateLink {
+  font-size: var(--size-caption);
+  font-weight: 500;
+  color: var(--color-ember-dot);
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

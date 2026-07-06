@@ -1,0 +1,107 @@
+.hero {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: var(--hero-bg-desktop);
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .hero {
+    background-image: var(--hero-bg-mobile);
+  }
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(23, 23, 23, 0.55) 0%, rgba(23, 23, 23, 0.75) 100%);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--color-pure-white);
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--size-display);
+  line-height: 1.1;
+  letter-spacing: -1.38px;
+  margin: 0 0 24px;
+}
+
+.emberDot {
+  color: var(--color-ember-dot);
+}
+
+.body {
+  font-size: var(--size-subheading);
+  line-height: 1.4;
+  letter-spacing: -0.38px;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 0 32px;
+}
+
+.ctaRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filledButton {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  font-weight: 500;
+  color: var(--color-charcoal-ink);
+  background: var(--color-pure-white);
+  border: none;
+  border-radius: var(--radius-button);
+  padding: 12px 24px;
+  text-decoration: none;
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+}
+
+.ghostButton {
+  font-family: var(--font-body);
+  font-size: var(--size-body);
+  font-weight: 500;
+  color: var(--color-pure-white);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius-button);
+  padding: 12px 24px;
+  text-decoration: none;
+}
+
+.shareLink {
+  display: inline-block;
+  font-size: var(--size-caption);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: 520px;
+  }
+  .headline {
+    font-size: 40px;
+    letter-spacing: -0.8px;
+  }
+}
