@@ -2,6 +2,7 @@ import type { ComponentType } from 'react';
 import HomeDesignPage from '../designs/home';
 import LeandraIslerDesignPage from '../designs/leandra-isler';
 import OevraDesignPage from '../designs/oevra';
+import TheLeapDesignPage from '../designs/the-leap';
 
 // Each design folder under src/designs/<slug>/ implements the same 11 shared
 // sections (Nav, Hero, Mission, AwardsBanner, ImpactStats, PhotoShowcase,
@@ -18,6 +19,7 @@ export const designRegistry: DesignEntry[] = [
   { key: 'home', label: 'Home — Editorial Atelier', Component: HomeDesignPage },
   { key: 'leandra-isler', label: 'Leandra-Isler — Pressed Vellum', Component: LeandraIslerDesignPage },
   { key: 'oevra', label: 'Oevra — Sage Greenhouse', Component: OevraDesignPage },
+  { key: 'the-leap', label: 'The Leap — Creator Cream', Component: TheLeapDesignPage },
 ];
 
 export const defaultDesignKey = designRegistry[0].key;

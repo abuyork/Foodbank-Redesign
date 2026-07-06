@@ -1,0 +1,105 @@
+.hero {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: var(--section-gap) 32px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--size-display);
+  line-height: 1.03;
+  letter-spacing: -1.4px;
+  color: var(--color-espresso);
+  margin: 0 0 24px;
+}
+
+.body {
+  font-size: var(--size-subheading);
+  line-height: 1.5;
+  color: var(--color-espresso);
+  opacity: 0.8;
+  max-width: 480px;
+  margin: 0 0 32px;
+}
+
+.ctaRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.limeButton {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--color-espresso);
+  background: var(--color-lime);
+  border-radius: var(--radius-button);
+  padding: 14px 28px;
+  text-decoration: none;
+}
+
+.outlinedButton {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--color-espresso);
+  background: transparent;
+  border: 1px solid var(--color-espresso);
+  border-radius: var(--radius-button);
+  padding: 14px 28px;
+  text-decoration: none;
+}
+
+.shareLink {
+  font-size: var(--size-caption);
+  color: var(--color-espresso);
+  opacity: 0.6;
+  text-decoration: underline;
+}
+
+.imageWrap {
+  position: relative;
+  padding: 12px;
+  background: linear-gradient(135deg, var(--color-lilac), var(--color-mint));
+  border-radius: var(--radius-card);
+  transform: rotate(3deg);
+}
+
+.image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  bottom: -16px;
+  left: 24px;
+  background: var(--color-cream);
+  border: 1px solid var(--color-fog-border);
+  border-radius: var(--radius-nav);
+  padding: 8px 16px;
+  font-size: var(--size-caption);
+  font-weight: 700;
+  color: var(--color-espresso);
+  transform: rotate(-3deg);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .imageWrap {
+    transform: none;
+  }
+}

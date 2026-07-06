@@ -1,0 +1,60 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 16px 32px;
+  background: var(--color-cream);
+  border-radius: var(--radius-nav);
+  box-shadow: var(--shadow-nav);
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+}
+
+.logo {
+  height: 22px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.link {
+  font-family: var(--font-body);
+  font-size: var(--size-caption);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-espresso);
+  text-decoration: none;
+}
+
+.link:hover {
+  opacity: 0.7;
+}
+
+.donateButton {
+  font-family: var(--font-body);
+  font-size: var(--size-caption);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-espresso);
+  background: var(--color-lime);
+  border-radius: var(--radius-button);
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+@media (max-width: 720px) {
+  .links {
+    display: none;
+  }
+}

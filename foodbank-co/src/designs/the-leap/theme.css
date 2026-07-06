@@ -1,0 +1,55 @@
+/*
+ * Tokens transcribed 1:1 from /Designs/The Leap.md ("espresso ink on warm
+ * cream"). Tobias is a paid serif — substituted with Source Serif 4 (free,
+ * the spec's own documented substitute). Favorit/ABC Favorit are paid —
+ * substituted with Inter per spec.
+ */
+.theLeapRoot {
+  --color-espresso: #482317;
+  --color-fog-border: #e5e7eb;
+  --color-cream: #fafafa;
+  --color-lime: #ecf956;
+  --color-lilac: #efd8f0;
+  --color-mint: #c6e57d;
+  --color-lemon: #f3fb9a;
+  --color-sky: #b1dcfc;
+
+  --font-display: 'Source Serif 4', 'Tobias', serif;
+  --font-body: 'Inter', 'ABC Favorit', 'Favorit', sans-serif;
+
+  --size-caption: 13px;
+  --size-body: 16px;
+  --size-subheading: 20px;
+  --size-heading-sm: 27px;
+  --size-heading: 30px;
+  --size-heading-lg: 54px;
+  --size-display: clamp(36px, 5.5vw, 70px);
+
+  --radius-nav: 20px;
+  --radius-body: 6px;
+  --radius-card: 30px;
+  --radius-small-card: 15px;
+  --radius-link: 9px;
+  --radius-button: 100px;
+
+  --page-max-width: 1200px;
+  --section-gap: 80px;
+  --card-padding: 30px;
+  --element-gap: 16px;
+
+  --shadow-nav: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+
+  font-family: var(--font-body);
+  color: var(--color-espresso);
+  background: var(--color-cream);
+}
+
+.theLeapRoot * {
+  box-sizing: border-box;
+}
+
+.theLeapRoot .container {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}

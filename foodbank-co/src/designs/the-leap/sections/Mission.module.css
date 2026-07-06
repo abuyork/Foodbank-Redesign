@@ -1,0 +1,32 @@
+.section {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: var(--section-gap) 32px;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--size-heading-lg);
+  line-height: 1.03;
+  letter-spacing: -1.08px;
+  color: var(--color-espresso);
+  max-width: 700px;
+  margin: 0 0 24px;
+}
+
+.paragraph {
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-espresso);
+  opacity: 0.85;
+  max-width: 600px;
+  margin: 0 0 14px;
+}
+
+.note {
+  font-size: var(--size-caption);
+  color: var(--color-espresso);
+  opacity: 0.5;
+  margin-top: 20px;
+}
