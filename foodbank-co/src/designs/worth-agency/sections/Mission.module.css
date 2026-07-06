@@ -1,0 +1,28 @@
+.section {
+  padding: var(--section-gap) 24px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--size-heading-lg);
+  line-height: 1.15;
+  letter-spacing: -0.312px;
+  color: var(--color-charcoal);
+  margin: 0 0 24px;
+}
+
+.paragraph {
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-charcoal);
+  margin: 0 0 16px;
+}
+
+.note {
+  font-size: 14px;
+  color: var(--color-vermilion);
+  margin-top: 24px;
+}

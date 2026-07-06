@@ -1,0 +1,63 @@
+/*
+ * Tokens transcribed 1:1 from /Designs/Worth Agency.md ("studio gallery at
+ * golden hour"). Both custom faces (custom_47163, custom_47178) are paid —
+ * substituted with Inter (body/heading) and Archivo Narrow (the exclusive
+ * 400px display wordmark face) per the spec's own substitute lists.
+ * Zero shadows, zero buttons — every interactive element is an underlined
+ * link, and every section is centered.
+ */
+.worthAgencyRoot {
+  --color-blush: #f8d4d4;
+  --color-vermilion: #eb4726;
+  --color-mint: #d2fdd1;
+  --color-charcoal: #282828;
+  --color-white: #ffffff;
+  --color-jet-black: #000000;
+  --color-bone: #f9f9f9;
+
+  --font-display: 'Archivo Narrow', 'Söhne Breit', sans-serif;
+  --font-body: 'Inter', 'Söhne', sans-serif;
+
+  --size-body: 16px;
+  --size-subheading: 22px;
+  --size-heading-sm: 28px;
+  --size-heading: 42px;
+  --size-heading-lg: 52px;
+  --size-display: clamp(80px, 22vw, 400px);
+
+  --radius-tag: 12px;
+  --radius-card: 16px;
+  --radius-pill: 24px;
+
+  --page-max-width: 1200px;
+  --section-gap: 140px;
+  --card-padding: 40px;
+  --element-gap: 20px;
+
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+  background: var(--color-white);
+  text-align: center;
+}
+
+.worthAgencyRoot * {
+  box-sizing: border-box;
+}
+
+.worthAgencyRoot .container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.worthAgencyRoot .link {
+  color: var(--color-vermilion);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-vermilion);
+  padding-bottom: 1px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.worthAgencyRoot .link:hover {
+  color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+}

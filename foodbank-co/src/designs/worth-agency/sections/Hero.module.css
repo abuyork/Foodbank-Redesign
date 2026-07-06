@@ -1,0 +1,65 @@
+.hero {
+  background: var(--color-blush);
+  padding: 60px 24px 100px;
+  text-align: center;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--size-display);
+  line-height: 0.75;
+  letter-spacing: -0.011em;
+  color: var(--color-vermilion);
+  margin: 40px 0;
+  word-wrap: break-word;
+}
+
+.body {
+  max-width: 680px;
+  margin: 0 auto 32px;
+  font-size: var(--size-subheading);
+  line-height: 1.45;
+  color: var(--color-charcoal);
+}
+
+.linkRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 80px;
+}
+
+.link {
+  color: var(--color-vermilion);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-vermilion);
+  padding-bottom: 1px;
+  font-size: var(--size-body);
+}
+
+.link:hover {
+  color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+}
+
+.scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.scrollText {
+  color: var(--color-vermilion);
+  border-bottom: 1px solid var(--color-vermilion);
+  padding-bottom: 1px;
+  font-size: var(--size-body);
+}
+
+.arrow {
+  font-size: 20px;
+  color: var(--color-vermilion);
+}

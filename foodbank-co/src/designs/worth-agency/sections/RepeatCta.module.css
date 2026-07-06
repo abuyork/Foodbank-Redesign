@@ -1,0 +1,32 @@
+.section {
+  background: var(--color-blush);
+  padding: var(--section-gap) 24px;
+}
+
+.inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.body {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--size-heading);
+  line-height: 1.28;
+  letter-spacing: -0.252px;
+  color: var(--color-charcoal);
+  margin: 0 0 24px;
+}
+
+.cta {
+  color: var(--color-vermilion);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-vermilion);
+  padding-bottom: 1px;
+  font-size: var(--size-subheading);
+}
+
+.cta:hover {
+  color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+}
