@@ -1,11 +1,12 @@
 import type { HeroContent } from '../../../content/types';
+import heroSpecimen from '../../../assets/images/hero/hero-desktop-crop.jpg';
 import styles from './Hero.module.css';
 
 export default function Hero({ content }: { content: HeroContent }) {
   return (
     <header className={styles.hero}>
       <h1 className={styles.headline}>{content.headline}</h1>
-      <img className={styles.image} src={content.bgImageDesktop} alt="A child in Bali, helped by FoodBank" />
+      <img className={styles.image} src={heroSpecimen} alt="A child in Bali, helped by FoodBank" />
       <div className={styles.bottomRow}>
         <div>
           <p className={styles.body}>{content.body}</p>
