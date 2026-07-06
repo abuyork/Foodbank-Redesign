@@ -1,0 +1,26 @@
+.section {
+  padding: var(--section-gap) 0;
+}
+
+.label {
+  font-size: var(--size-caption);
+  color: var(--color-twilight-bronze);
+  padding: 0 40px;
+  margin: 0 0 24px;
+}
+
+.strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 0 40px;
+  scrollbar-width: thin;
+}
+
+.image {
+  flex: 0 0 auto;
+  height: 320px;
+  width: auto;
+  border-radius: var(--radius-image);
+  object-fit: cover;
+}

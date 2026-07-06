@@ -1,0 +1,60 @@
+/*
+ * Tokens transcribed 1:1 from /Designs/Leandra-Isler.md
+ * ("dried botanicals pressed into warm vellum"). PP Neue Montreal is a
+ * paid face — substituted with the spec's own free fallback, Inter.
+ * Zero border-radius, zero elevation, zero card containers by design.
+ */
+.leandraIslerRoot {
+  --color-vellum-sand: #f4e6cd;
+  --color-pressed-linen: #edddc3;
+  --color-aged-ink: #1e211e;
+  --color-charcoal-black: #000000;
+  --color-twilight-bronze: #8f774b;
+  --color-hayfield: #ba9d6a;
+  --color-wheat-sheaf: #d6bd97;
+
+  --font-body: 'Inter', 'PP Neue Montreal', 'Söhne', sans-serif;
+
+  --size-caption: 14px;
+  --size-body-sm: 16px;
+  --size-body: 18px;
+  --size-subheading: 24px;
+  --size-heading-sm: 26px;
+  --size-heading: 40px;
+  --size-heading-lg: 75px;
+  --size-display: clamp(56px, 11vw, 173px);
+
+  --radius-tag: 0px;
+  --radius-card: 0px;
+  --radius-image: 4px;
+  --radius-button: 0px;
+
+  --section-gap: 100px;
+  --element-gap: 6px;
+
+  --gradient-vellum-wash: linear-gradient(
+    184deg,
+    var(--color-twilight-bronze) 0%,
+    var(--color-hayfield) 35%,
+    var(--color-wheat-sheaf) 65%,
+    var(--color-vellum-sand) 100%
+  );
+
+  font-family: var(--font-body);
+  color: var(--color-aged-ink);
+  background: var(--color-vellum-sand);
+}
+
+.leandraIslerRoot * {
+  box-sizing: border-box;
+}
+
+.leandraIslerRoot .hairline {
+  border: none;
+  border-top: 1px solid var(--color-aged-ink);
+  margin: 0;
+}
+
+.leandraIslerRoot a {
+  color: inherit;
+}

@@ -1,0 +1,19 @@
+.section {
+  padding: var(--section-gap) 40px;
+}
+
+.body {
+  font-weight: 500;
+  font-size: clamp(24px, 3.4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-charcoal-black);
+  max-width: 900px;
+  margin: 0 0 24px;
+}
+
+.cta {
+  font-size: var(--size-body);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

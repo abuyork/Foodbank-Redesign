@@ -1,0 +1,47 @@
+.section {
+  padding: var(--section-gap) 40px;
+}
+
+.heading {
+  font-weight: 500;
+  font-size: var(--size-heading);
+  line-height: 1.2;
+  color: var(--color-charcoal-black);
+  max-width: 65ch;
+  margin: 0 0 24px;
+}
+
+.body {
+  font-size: var(--size-body);
+  line-height: 1.5;
+  max-width: 65ch;
+  color: var(--color-aged-ink);
+  margin: 0 0 16px;
+}
+
+.instaLink {
+  font-size: var(--size-body-sm);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.statRow {
+  display: flex;
+  gap: 80px;
+  margin-top: 64px;
+  flex-wrap: wrap;
+}
+
+.statValue {
+  font-weight: 500;
+  font-size: clamp(40px, 6vw, 75px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-twilight-bronze);
+  margin: 0 0 8px;
+}
+
+.statLabel {
+  font-size: var(--size-caption);
+  color: var(--color-aged-ink);
+}
