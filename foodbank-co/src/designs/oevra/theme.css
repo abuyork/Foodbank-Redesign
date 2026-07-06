@@ -1,0 +1,63 @@
+/*
+ * Tokens transcribed 1:1 from /Designs/Oevra.md ("sage greenhouse at dawn").
+ * Suisse Int'l is a paid face — substituted with Inter per the spec's own
+ * fallback list. Space Grotesk is used as named (it's a free Google Font).
+ * Zero shadows anywhere; separation comes from whitespace and hairlines.
+ */
+.oevraRoot {
+  --color-sage: #778643;
+  --color-ink-black: #000000;
+  --color-pure-canvas: #ffffff;
+  --color-graphite: #4e4e4e;
+  --color-mist: #c8c8c8;
+
+  --gradient-sage-mist: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(119, 134, 67, 0.35) 0%,
+    rgba(119, 134, 67, 0.08) 50%,
+    #ffffff 100%
+  );
+
+  --font-display: 'Inter', 'Suisse Int\'l', sans-serif;
+  --font-body: 'Space Grotesk', 'Inter', sans-serif;
+
+  --size-body: 15px;
+  --size-subheading: 34px;
+  --size-heading-sm: 45px;
+  --size-heading: 75px;
+  --size-display: clamp(40px, 6.5vw, 90px);
+
+  --radius-card: 15px;
+  --radius-image: 15px;
+  --radius-button: 22.5px;
+
+  --page-max-width: 1200px;
+  --section-gap: 75px;
+  --card-padding: 30px;
+  --element-gap: 23px;
+
+  font-family: var(--font-body);
+  color: var(--color-ink-black);
+  background: var(--color-pure-canvas);
+}
+
+.oevraRoot * {
+  box-sizing: border-box;
+}
+
+.oevraRoot .container {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.oevraRoot .sectionLabel {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  margin-bottom: 16px;
+}

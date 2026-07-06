@@ -1,0 +1,31 @@
+.section {
+  padding: var(--section-gap) 0;
+}
+
+.label {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.strip {
+  display: flex;
+  gap: var(--element-gap);
+  overflow-x: auto;
+  padding: 24px 32px 8px;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+.imageCard {
+  flex: 0 0 auto;
+  height: 280px;
+  width: auto;
+  border-radius: var(--radius-image);
+  border: 1px solid var(--color-ink-black);
+  object-fit: cover;
+}
+
+.imageCard:nth-child(even) {
+  margin-top: 16px;
+}
